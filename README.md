@@ -1,8 +1,8 @@
-# MATLAB Code for Matollini et al. (2026)
+# MATLAB Code for Mattolini et al. (2026)
 
 This repository contains the MATLAB code used in the study:
 
-**Matollini et al. (2026)**.
+**Mattolini et al. (2026)**.
 
 ## Repository Structure
 
@@ -35,4 +35,4 @@ In addition, the Elastix toolbox is included in this repository and does not req
 
 If you use this code in your research, please cite:
 
-*Matollini et al. (2026).*
+*Mattolini et al. (2026).*
